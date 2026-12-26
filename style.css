@@ -336,3 +336,12 @@ ul.main-menu li a.active {
   box-shadow: 0 3px 5px rgba(0, 0, 0, 0.2);
 }
 
+
+/* Small screens: keep the name and menu inside the page */
+@media (max-width: 600px) {
+  .header { padding: 20px; gap: 10px; }
+  .header img { width: 80px; height: auto; }
+  .header-content h1 { font-size: 3.6rem; line-height: 1.2; }
+  ul.main-menu li { flex: 1 1 auto; }
+  ul.main-menu li a { font-size: 1.4rem; padding: 10px 6px; white-space: nowrap; }
+}
